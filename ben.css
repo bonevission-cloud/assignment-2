@@ -1,0 +1,45 @@
+.Big-Container {
+    background-color:whitesmoke;
+    display: flex;
+    flex-direction: row;
+}
+
+.jb-container {
+    
+   background-color: lightblue;
+   justify-content: flex-startx;
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 700px;
+    border-bottom-left-radius: 80px;
+    border-bottom-right-radius: 80px;
+}
+.shirt {
+    background-color: rgb(99, 141, 99);
+    padding-top: 20px;
+    width: 400px;
+    height: 400px;
+    margin-top: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+#jb-container {
+    width: 500px;
+    height: 700px;
+    background-color: rgb(131, 67, 67);
+    
+}
+.shirt img {
+    width: 400px;
+    height: 400px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.main-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
